@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-align: center;
+            justify-content: center;
+        }
+        body{
+            background-color: aliceblueS;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+        }
+        h1{
+            background-color: blue;
+            color: white;
+            padding: 2px;
+            margin: 20px;
+            border: 2px dotted white;
+        }
+        button:hover{
+            color: white;
+            background-color: blue;
+        }
+        #Registrationform{
+            display: flex;
+            flex-direction: column;
+            background-color: wheat;
+            padding: 5px;
+            margin: 20px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        #box{
+            padding: 5px;
+            border: 2px solid black;
+            margin: 20px;
+            border-radius: 12px;
+        }
+        label{
+            font-weight: bold;
+        }
+        button{
+            color: black;
+            padding: 2px;
+            margin:  2px;
+            border-radius: 6px;
+            font-size: large;
+
+        }
+        button:hover{
+            background-color: #123a85;
+        }
+        input{
+            padding: 2px;
+            border:  black 0.5px solid;
+        }
+    
+        #button{
+            width: 800px;
+            background-color: #326cd8;
+            margin: 2px;
+            margin-left: 500px;
+            margin-right: 500px;
+            padding: 2px;
+            border: 2px solid white;
+            border-radius: 5px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <hr>
+    <form id="Registrationform">
+    <div id="box">
+    <label>Name:-</label>
+    <input type="text" placeholder="Enter your name" required>
+    <br><br>
+    <label>Father's Name:-</label>
+    <input type="text" placeholder="Enter your father's name" required>
+    <br><br>
+    <label>Mother's Name:-</label>
+    <input type="text" placeholder="Enter your mother's name" required>
+    <br><br>
+    <label>Address:-</label>
+    <input type="text" placeholder="Enter your address" required>
+    <br><br>
+    <label>DOB:-</label>
+    <input type="date">
+    <br><br>
+    <label>E-mail:-</label>
+    <input type="email" placeholder="Give your email" required>
+    <br><br>
+    <label>Gender</label required>
+    <input type="radio" name="Gender">Male
+    <input type="radio" name="Gender">Female
+    <input type="radio" name="Gender">others 
+    <br><br>
+    <strong>10<sup>th</sup>details</strong><br><br>
+    <label>Enter your percentage:-</label>
+    <input type="number" placeholder="Provide percentage" required>
+    <br><br>
+    <label>Upload your 10<sup>th</sup>Marksheet:-</label>
+    <input type="file" allowed=".pdf">
+    <small>only pdf file allowed</small>
+    <br><br>
+    <strong>12<sup>th</sup>details</strong><br><br>
+    <label>Provide your stream</label>
+    <select>
+        <option>PCM</option>
+        <option>PCB</option>
+        <option>PCMB</option>
+        <option>COMMERCE</option>
+        <option>HUMANITIES</option>
+    </select> 
+    <br><br>
+    <label>Enter your percentage:-</label>
+    <input type="number" placeholder="Provide percentage" required>
+    <br><br>
+    <label>Upload your 12<sup>th</sup>Marksheet:-</label>
+    <input type="file" allowed=".pdf">
+    <small>only pdf file allowed</small>
+    <br><br>
+    <label>Choose your course</label>
+    <select required>
+        <option>B.Tech cse</option>
+        <option>B.Tech civil</option>
+        <option>B.Tech electrical</option>
+        <option>B.Tech mechanical</option>
+        <option>B.Com</option>
+        <option>BCA</option>
+        <option>BBA</option>
+        <option>MCA</option>
+        <option>MBA</option>
+    </select> 
+    <br><br>
+    <label required>Password</label>
+    <input type="password" required>
+    <br><br>
+    <input type="checkbox">
+    <label required>I accept all terms and condition</label>
+    <br><br>
+    <div id="button">
+        <button>Submit</button>
+        <button>Reset</button>
+    </div>
+    </div>
+    </form>
+</body>
+</html>
